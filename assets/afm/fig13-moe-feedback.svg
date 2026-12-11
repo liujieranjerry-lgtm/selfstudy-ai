@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <rect width="900" height="540" fill="#FFFFFF"/>
+  <text x="40" y="42" font-size="22" font-weight="600" fill="#1F2933">负载不均的两个轮子：热专家越热，冷专家越冷</text>
+  <text x="40" y="68" font-size="13" fill="#7B8794">路由器没人管的时候，这两条反馈会自己转起来</text>
+  <rect x="330" y="92" width="240" height="48" rx="10" fill="#E8F1FB" stroke="#7FA8D0"/>
+  <text x="450.0" y="121.0" font-size="14" text-anchor="middle" fill="#1F2933">路由器给分</text>
+  <line x1="450" y1="140" x2="450" y2="176" stroke="#7B8794" stroke-width="1.6" marker-end="url(#ar)"/>
+  <rect x="300" y="182" width="300" height="50" rx="10" fill="#FDF3E7" stroke="#D9A15B"/>
+  <text x="450.0" y="212.0" font-size="14" text-anchor="middle" fill="#1F2933">专家 3 拿到的 token 多</text>
+  <line x1="450" y1="232" x2="450" y2="268" stroke="#7B8794" stroke-width="1.6" marker-end="url(#ar)"/>
+  <rect x="300" y="274" width="300" height="50" rx="10" fill="#FDF3E7" stroke="#D9A15B"/>
+  <text x="450.0" y="304.0" font-size="14" text-anchor="middle" fill="#1F2933">该专家见得多、被训练得更好</text>
+  <line x1="450" y1="324" x2="450" y2="358" stroke="#7B8794" stroke-width="1.6" marker-end="url(#ar)"/>
+  <rect x="300" y="364" width="300" height="50" rx="10" fill="#FDF3E7" stroke="#D9A15B"/>
+  <text x="450.0" y="394.0" font-size="14" text-anchor="middle" fill="#1F2933">下次它更容易被选中</text>
+  <path d="M600,389 C700,389 700,207 600,207" fill="none" stroke="#7B8794" stroke-width="1.6" marker-end="url(#ar)"/>
+  <text x="742" y="300" font-size="12.5" text-anchor="start" fill="#B4553D" font-weight="normal">正反馈</text>
+  <rect x="60" y="440" width="360" height="52" rx="10" fill="#F5F7FA" stroke="#9AA5B1"/>
+  <text x="240.0" y="461.9" font-size="13.5" text-anchor="middle" fill="#1F2933">另一头：专家 7 少被选中</text>
+  <text x="240.0" y="480.9" font-size="12.5" text-anchor="middle" fill="#52606D">→ 样本少、学得差 → 更少被选中</text>
+  <text x="470" y="472" font-size="13" text-anchor="start" fill="#52606D" font-weight="normal">结果：一半专家忙到拥挤，另一半基本闲着。</text>
+  <text x="470" y="496" font-size="13" text-anchor="start" fill="#52606D" font-weight="normal">所以要有辅助损失把活分匀。</text>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7B8794"/>
+    </marker>
+  </defs>
+</svg>

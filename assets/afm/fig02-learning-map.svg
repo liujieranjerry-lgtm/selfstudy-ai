@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <rect width="900" height="560" fill="#FFFFFF"/>
+  <text x="40" y="42" font-size="22" font-weight="600" fill="#1F2933">学习地图：这条知识链是怎么补出来的</text>
+
+  <rect x="60" y="70" width="760" height="46" rx="9" fill="#E8F1FB" stroke="#7FA8D0"/>
+  <text x="80" y="99" font-size="15" fill="#1F2933">① 起点：什么是 MoE？</text>
+
+  <line x1="120" y1="116" x2="120" y2="136" stroke="#7B8794" stroke-width="1.5" marker-end="url(#ar)"/>
+  <rect x="90" y="140" width="730" height="46" rx="9" fill="#F5F7FA" stroke="#9AA5B1"/>
+  <text x="110" y="169" font-size="15" fill="#1F2933">② 诊断：缺 FFN 前置 → 先补 FFN</text>
+
+  <line x1="150" y1="186" x2="150" y2="206" stroke="#7B8794" stroke-width="1.5" marker-end="url(#ar)"/>
+  <rect x="120" y="210" width="700" height="46" rx="9" fill="#F5F7FA" stroke="#9AA5B1"/>
+  <text x="140" y="239" font-size="15" fill="#1F2933">③ FFN：升维 → 激活 → 降维；参数大头在这一层</text>
+
+  <line x1="180" y1="256" x2="180" y2="276" stroke="#7B8794" stroke-width="1.5" marker-end="url(#ar)"/>
+  <rect x="150" y="280" width="670" height="46" rx="9" fill="#F5F7FA" stroke="#9AA5B1"/>
+  <text x="170" y="309" font-size="15" fill="#1F2933">④ 追问 attention → 补 Q/K/V 与按权重混合</text>
+
+  <line x1="210" y1="326" x2="210" y2="346" stroke="#7B8794" stroke-width="1.5" marker-end="url(#ar)"/>
+  <rect x="180" y="350" width="640" height="46" rx="9" fill="#FDF3E7" stroke="#D9A15B"/>
+  <text x="200" y="379" font-size="15" fill="#1F2933">⑤ 回到主线 MoE：专家、路由器、top-k、算例</text>
+
+  <line x1="240" y1="396" x2="240" y2="416" stroke="#7B8794" stroke-width="1.5" marker-end="url(#ar)"/>
+  <rect x="210" y="420" width="610" height="46" rx="9" fill="#FDF3E7" stroke="#D9A15B"/>
+  <text x="230" y="449" font-size="15" fill="#1F2933">⑥ 补代价：显存、通信、负载均衡</text>
+
+  <line x1="270" y1="466" x2="270" y2="486" stroke="#7B8794" stroke-width="1.5" marker-end="url(#ar)"/>
+  <rect x="240" y="490" width="580" height="46" rx="9" fill="#E8F1FB" stroke="#7FA8D0"/>
+  <text x="260" y="519" font-size="15" fill="#1F2933">⑦ 自测与复述（检查题见「问题清单」一节）</text>
+
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7B8794"/>
+    </marker>
+  </defs>
+</svg>

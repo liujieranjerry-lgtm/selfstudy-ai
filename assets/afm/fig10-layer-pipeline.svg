@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <rect width="900" height="540" fill="#FFFFFF"/>
+  <text x="40" y="40" font-size="22" font-weight="600" fill="#1F2933">一层里的固定顺序，以及两次「加回原件」</text>
+
+  <rect x="220" y="60" width="360" height="44" rx="10" fill="#E8F1FB" stroke="#7FA8D0"/>
+  <text x="400" y="88" font-size="14" text-anchor="middle" fill="#1F2933">输入 x：含之前所有层攒下的全部内容</text>
+
+  <line x1="400" y1="104" x2="400" y2="126" stroke="#7B8794" stroke-width="1.6" marker-end="url(#a4)"/>
+  <rect x="260" y="128" width="280" height="36" rx="8" fill="#F5F7FA" stroke="#9AA5B1"/>
+  <text x="400" y="152" font-size="14" text-anchor="middle" fill="#1F2933">① 归一化　拉回稳定尺度</text>
+
+  <line x1="400" y1="164" x2="400" y2="184" stroke="#7B8794" stroke-width="1.6" marker-end="url(#a4)"/>
+  <rect x="200" y="186" width="400" height="46" rx="8" fill="#FDF3E7" stroke="#D9A15B"/>
+  <text x="400" y="214" font-size="14" text-anchor="middle" fill="#1F2933">② attention（横向）＋ 残差</text>
+
+  <line x1="400" y1="232" x2="400" y2="250" stroke="#7B8794" stroke-width="1.6" marker-end="url(#a4)"/>
+  <rect x="260" y="252" width="280" height="40" rx="8" fill="#FFFFFF" stroke="#3E7CB1"/>
+  <text x="400" y="278" font-size="15" text-anchor="middle" fill="#1F2933">x ＋ A</text>
+
+  <line x1="400" y1="292" x2="400" y2="312" stroke="#7B8794" stroke-width="1.6" marker-end="url(#a4)"/>
+  <rect x="260" y="314" width="280" height="36" rx="8" fill="#F5F7FA" stroke="#9AA5B1"/>
+  <text x="400" y="338" font-size="14" text-anchor="middle" fill="#1F2933">③ 归一化　再拉一次尺度</text>
+
+  <line x1="400" y1="350" x2="400" y2="370" stroke="#7B8794" stroke-width="1.6" marker-end="url(#a4)"/>
+  <rect x="200" y="372" width="400" height="46" rx="8" fill="#FDF3E7" stroke="#D9A15B"/>
+  <text x="400" y="400" font-size="14" text-anchor="middle" fill="#1F2933">④ FFN（纵向）＋ 残差</text>
+
+  <line x1="400" y1="418" x2="400" y2="436" stroke="#7B8794" stroke-width="1.6" marker-end="url(#a4)"/>
+  <rect x="260" y="438" width="280" height="40" rx="8" fill="#FFFFFF" stroke="#3E7CB1"/>
+  <text x="400" y="464" font-size="15" text-anchor="middle" fill="#1F2933">x ＋ A ＋ F</text>
+
+  <line x1="400" y1="478" x2="400" y2="498" stroke="#7B8794" stroke-width="1.6" marker-end="url(#a4)"/>
+  <text x="400" y="522" font-size="14" text-anchor="middle" fill="#3E7CB1">交给下一层，整套再重复一遍</text>
+
+  <rect x="632" y="186" width="238" height="292" rx="10" fill="#FBFBFC" stroke="#D9E2EC" stroke-dasharray="5 4"/>
+  <text x="650" y="214" font-size="13" font-weight="600" fill="#1F2933">残差在做什么</text>
+  <text x="650" y="240" font-size="12" fill="#52606D">每次子层算完，把进这个</text>
+  <text x="650" y="258" font-size="12" fill="#52606D">子层之前的那份表示，整份</text>
+  <text x="650" y="276" font-size="12" fill="#52606D">加回来。</text>
+  <text x="650" y="306" font-size="12" fill="#52606D">是「旧账上添一笔」，不是</text>
+  <text x="650" y="324" font-size="12" fill="#52606D">「把账本换成一笔」。</text>
+  <text x="650" y="356" font-size="12" fill="#52606D">所以叠几十层，最初那份</text>
+  <text x="650" y="374" font-size="12" fill="#52606D">信息也不会被冲掉。</text>
+  <text x="650" y="406" font-size="12" fill="#52606D">归一化只改尺度，不改</text>
+  <text x="650" y="424" font-size="12" fill="#52606D">「账上有什么」。</text>
+
+  <defs>
+    <marker id="a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7B8794"/>
+    </marker>
+  </defs>
+</svg>

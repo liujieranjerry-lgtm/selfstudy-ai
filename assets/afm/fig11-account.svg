@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <rect width="900" height="500" fill="#FFFFFF"/>
+  <text x="40" y="42" font-size="22" font-weight="600" fill="#1F2933">一层里这个词的表示只被「加」了两次，没有一次是「替换」</text>
+  <text x="40" y="68" font-size="13" fill="#7B8794">把它当账本看：每层只在旧账上添两笔</text>
+  <rect x="300" y="96" width="300" height="48" rx="10" fill="#E8F1FB" stroke="#7FA8D0"/>
+  <text x="450.0" y="124.9" font-size="13.5" text-anchor="middle" fill="#1F2933">x：原输入（含之前所有层攒下的全部内容）</text>
+  <line x1="450" y1="144" x2="450" y2="186" stroke="#7B8794" stroke-width="1.6" marker-end="url(#ar)"/>
+  <text x="470" y="170" font-size="13" text-anchor="start" fill="#B4553D" font-weight="normal">+ A（attention 借来的内容）</text>
+  <rect x="300" y="192" width="300" height="48" rx="10" fill="#FFFFFF" stroke="#3E7CB1"/>
+  <text x="450.0" y="221.4" font-size="15" text-anchor="middle" fill="#1F2933">x + A</text>
+  <text x="620" y="222" font-size="12.5" text-anchor="start" fill="#52606D" font-weight="normal">FFN 开始前，账上的全部</text>
+  <line x1="450" y1="240" x2="450" y2="282" stroke="#7B8794" stroke-width="1.6" marker-end="url(#ar)"/>
+  <text x="470" y="266" font-size="13" text-anchor="start" fill="#B4553D" font-weight="normal">+ F（FFN 组合出的改动）</text>
+  <rect x="300" y="288" width="300" height="48" rx="10" fill="#FFFFFF" stroke="#3E7CB1"/>
+  <text x="450.0" y="317.4" font-size="15" text-anchor="middle" fill="#1F2933">x + A + F</text>
+  <line x1="450" y1="336" x2="450" y2="378" stroke="#7B8794" stroke-width="1.6" marker-end="url(#ar)"/>
+  <rect x="350" y="380" width="200" height="44" rx="10" fill="#FFFFFF" stroke="#3E7CB1" stroke-dasharray="5 3"/>
+  <text x="450.0" y="407.0" font-size="14" text-anchor="middle" fill="#1F2933">交给下一层</text>
+  <text x="60" y="452" font-size="12.5" text-anchor="start" fill="#52606D" font-weight="normal">归一化只把数值拉回稳定尺度，不改「账上有什么」——它不在账本上加东西，只是把字写工整。</text>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7B8794"/>
+    </marker>
+  </defs>
+</svg>

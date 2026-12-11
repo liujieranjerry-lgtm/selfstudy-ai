@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <rect width="900" height="380" fill="#FFFFFF"/>
+  <text x="40" y="42" font-size="22" font-weight="600" fill="#1F2933">q、k、v 不是输入，是同一份表示过三套参数算出来的</text>
+
+  <rect x="50" y="150" width="150" height="70" rx="10" fill="#E8F1FB" stroke="#7FA8D0"/>
+  <text x="125" y="180" font-size="15" text-anchor="middle" fill="#1F2933">这个词的表示 x</text>
+  <text x="125" y="202" font-size="12" text-anchor="middle" fill="#7B8794">一串数字</text>
+
+  <line x1="206" y1="185" x2="286" y2="100" stroke="#7B8794" stroke-width="1.6" marker-end="url(#a2)"/>
+  <line x1="206" y1="185" x2="286" y2="185" stroke="#7B8794" stroke-width="1.6" marker-end="url(#a2)"/>
+  <line x1="206" y1="185" x2="286" y2="270" stroke="#7B8794" stroke-width="1.6" marker-end="url(#a2)"/>
+
+  <rect x="292" y="76" width="92" height="48" rx="8" fill="#F5F7FA" stroke="#9AA5B1"/>
+  <text x="338" y="106" font-size="15" text-anchor="middle" fill="#1F2933">W q</text>
+  <rect x="292" y="161" width="92" height="48" rx="8" fill="#F5F7FA" stroke="#9AA5B1"/>
+  <text x="338" y="191" font-size="15" text-anchor="middle" fill="#1F2933">W k</text>
+  <rect x="292" y="246" width="92" height="48" rx="8" fill="#F5F7FA" stroke="#9AA5B1"/>
+  <text x="338" y="276" font-size="15" text-anchor="middle" fill="#1F2933">W v</text>
+
+  <line x1="390" y1="100" x2="470" y2="100" stroke="#7B8794" stroke-width="1.6" marker-end="url(#a2)"/>
+  <line x1="390" y1="185" x2="470" y2="185" stroke="#7B8794" stroke-width="1.6" marker-end="url(#a2)"/>
+  <line x1="390" y1="270" x2="470" y2="270" stroke="#7B8794" stroke-width="1.6" marker-end="url(#a2)"/>
+
+  <rect x="476" y="76" width="330" height="48" rx="8" fill="#FDF3E7" stroke="#D9A15B"/>
+  <text x="492" y="106" font-size="14" fill="#1F2933">q　我这次想找什么</text>
+  <rect x="476" y="161" width="330" height="48" rx="8" fill="#FDF3E7" stroke="#D9A15B"/>
+  <text x="492" y="191" font-size="14" fill="#1F2933">k　我可以被什么找到（标签）</text>
+  <rect x="476" y="246" width="330" height="48" rx="8" fill="#FDF3E7" stroke="#D9A15B"/>
+  <text x="492" y="276" font-size="14" fill="#1F2933">v　我实际交出去的内容</text>
+
+  <text x="50" y="340" font-size="13" fill="#52606D">三套参数都是训练学出来的「看法」：决定该跟谁对齐、按什么标准对齐。</text>
+  <text x="50" y="362" font-size="13" fill="#52606D">正因为拆成三套，「我像什么」和「我想找什么」才不必绑在一起。</text>
+
+  <defs>
+    <marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7B8794"/>
+    </marker>
+  </defs>
+</svg>

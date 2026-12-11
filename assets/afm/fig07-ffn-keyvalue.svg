@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <rect width="900" height="470" fill="#FFFFFF"/>
+  <text x="40" y="42" font-size="22" font-weight="600" fill="#1F2933">FFN 像一个巨大的键-值表：检测器亮起，它配的内容按亮度写回</text>
+
+  <rect x="330" y="66" width="240" height="46" rx="10" fill="#E8F1FB" stroke="#7FA8D0"/>
+  <text x="450" y="95" font-size="14" text-anchor="middle" fill="#1F2933">输入：这个词这一层的表示</text>
+
+  <line x1="450" y1="114" x2="450" y2="140" stroke="#7B8794" stroke-width="1.6" marker-end="url(#a3)"/>
+
+  <rect x="120" y="146" width="660" height="82" rx="10" fill="#F5F7FA" stroke="#9AA5B1"/>
+  <text x="140" y="176" font-size="15" font-weight="600" fill="#1F2933">第一层：一排检测器（升维，变成好几倍宽）</text>
+  <text x="140" y="200" font-size="13" fill="#52606D">每个通道只问一句：有我的模式吗？</text>
+  <text x="140" y="220" font-size="13" fill="#52606D">① ② ③ ④ ⑤ ……（真正被激活的通常只有少数几个）</text>
+
+  <line x1="450" y1="230" x2="450" y2="256" stroke="#7B8794" stroke-width="1.6" marker-end="url(#a3)"/>
+  <text x="462" y="250" font-size="13" fill="#C05621">这里 ② 和 ⑤ 亮了</text>
+
+  <rect x="120" y="262" width="660" height="86" rx="10" fill="#FDF3E7" stroke="#D9A15B"/>
+  <text x="140" y="292" font-size="15" font-weight="600" fill="#1F2933">第二层：每个检测器配着一串内容（降维，压回原宽度）</text>
+  <text x="140" y="316" font-size="13" fill="#52606D">② →「法国 / 首都 / 城市」相关属性　　⑤ →「旅游 / 地标」相关属性</text>
+  <text x="140" y="338" font-size="13" fill="#52606D">被激活的才写出去；没亮的通道什么也不写。</text>
+
+  <line x1="450" y1="350" x2="450" y2="376" stroke="#7B8794" stroke-width="1.6" marker-end="url(#a3)"/>
+
+  <rect x="270" y="382" width="360" height="44" rx="10" fill="#FFFFFF" stroke="#3E7CB1" stroke-dasharray="4 3"/>
+  <text x="450" y="410" font-size="14" text-anchor="middle" fill="#3E7CB1">这些内容相加，写回这个位置</text>
+
+  <text x="40" y="456" font-size="13" fill="#52606D">所以「巴黎是首都」不必出现在句子里：它在参数里，遇到「法国的首都」这种组合就被算出来。</text>
+
+  <defs>
+    <marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7B8794"/>
+    </marker>
+  </defs>
+</svg>

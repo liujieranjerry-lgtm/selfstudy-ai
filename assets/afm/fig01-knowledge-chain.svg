@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <rect width="900" height="560" fill="#FFFFFF"/>
+  <text x="40" y="42" font-size="22" font-weight="600" fill="#1F2933">知识链：attention → FFN → MoE</text>
+
+  <rect x="180" y="70" width="540" height="52" rx="10" fill="#F5F7FA" stroke="#9AA5B1"/>
+  <text x="450" y="102" font-size="15" text-anchor="middle" fill="#1F2933">token 序列（每个词先变成一串数字）</text>
+  <line x1="450" y1="122" x2="450" y2="152" stroke="#7B8794" stroke-width="1.6" marker-end="url(#ar)"/>
+
+  <rect x="180" y="156" width="540" height="72" rx="10" fill="#E8F1FB" stroke="#7FA8D0"/>
+  <text x="450" y="184" font-size="15" text-anchor="middle" fill="#1F2933">attention —— token 之间交换信息</text>
+  <text x="450" y="208" font-size="13" text-anchor="middle" fill="#52606D">Q / K / V，按相关度加权混合</text>
+  <line x1="450" y1="228" x2="450" y2="258" stroke="#7B8794" stroke-width="1.6" marker-end="url(#ar)"/>
+
+  <rect x="180" y="262" width="540" height="72" rx="10" fill="#E8F1FB" stroke="#7FA8D0"/>
+  <text x="450" y="290" font-size="15" text-anchor="middle" fill="#1F2933">FFN —— 每个 token 各自加工</text>
+  <text x="450" y="314" font-size="13" text-anchor="middle" fill="#52606D">升维 → 激活 → 降维（参数大头在这一层）</text>
+
+  <line x1="726" y1="298" x2="726" y2="392" stroke="#D9A15B" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#ar2)"/>
+  <text x="738" y="330" font-size="13" fill="#B8792E">MoE 替换的</text>
+  <text x="738" y="350" font-size="13" fill="#B8792E">就是这一层</text>
+
+  <line x1="450" y1="334" x2="450" y2="398" stroke="#7B8794" stroke-width="1.6" marker-end="url(#ar)"/>
+
+  <rect x="150" y="402" width="600" height="84" rx="10" fill="#FDF3E7" stroke="#D9A15B"/>
+  <text x="450" y="430" font-size="15" text-anchor="middle" fill="#1F2933">MoE 层 —— 把这一层 FFN 拆成 N 个专家</text>
+  <text x="450" y="454" font-size="13" text-anchor="middle" fill="#52606D">路由器打分 → 取 top-k 个专家 → 按门控分数加权合并</text>
+  <text x="450" y="474" font-size="13" text-anchor="middle" fill="#52606D">（其余专家不参与，参数容量与计算量解耦）</text>
+  <line x1="450" y1="486" x2="450" y2="508" stroke="#7B8794" stroke-width="1.6" marker-end="url(#ar)"/>
+
+  <rect x="300" y="512" width="300" height="38" rx="8" fill="#FFFFFF" stroke="#3E7CB1" stroke-dasharray="4 3"/>
+  <text x="450" y="536" font-size="13" text-anchor="middle" fill="#3E7CB1">下一层（整套再重复一遍）</text>
+
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7B8794"/>
+    </marker>
+    <marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#D9A15B"/>
+    </marker>
+  </defs>
+</svg>

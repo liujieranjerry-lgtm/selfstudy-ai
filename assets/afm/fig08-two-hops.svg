@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <rect width="900" height="560" fill="#FFFFFF"/>
+  <text x="40" y="42" font-size="22" font-weight="600" fill="#1F2933">一跳只到邻词：要拿到「她 = 小红」，得跑两层</text>
+  <text x="46" y="88" font-size="15" text-anchor="start" fill="#1F2933" font-weight="600">第 1 层：只能直接相遇</text>
+  <rect x="60" y="104" width="120" height="44" rx="10" fill="#E8F1FB" stroke="#7FA8D0"/>
+  <text x="120.0" y="131.0" font-size="14" text-anchor="middle" fill="#1F2933">「她」</text>
+  <rect x="60" y="168" width="120" height="44" rx="10" fill="#E8F1FB" stroke="#7FA8D0"/>
+  <text x="120.0" y="195.0" font-size="14" text-anchor="middle" fill="#1F2933">「苹果」</text>
+  <rect x="340" y="104" width="240" height="44" rx="10" fill="#EAF5EC" stroke="#7FB089"/>
+  <text x="460.0" y="131.0" font-size="14" text-anchor="middle" fill="#1F2933">一次混合 → 拿到「小红」</text>
+  <rect x="340" y="168" width="240" height="44" rx="10" fill="#F5F7FA" stroke="#9AA5B1"/>
+  <text x="460.0" y="195.0" font-size="14" text-anchor="middle" fill="#1F2933">一次混合 → 只拿到「递」「给」</text>
+  <line x1="180" y1="126" x2="340" y2="126" stroke="#7B8794" stroke-width="1.6" marker-end="url(#ar)"/>
+  <line x1="180" y1="190" x2="340" y2="190" stroke="#7B8794" stroke-width="1.6" marker-end="url(#ar)"/>
+  <text x="600" y="184" font-size="12.5" text-anchor="start" fill="#B4553D" font-weight="normal">拿不到「小红」——隔了一层</text>
+  <line x1="46" y1="248" x2="854" y2="248" stroke="#D9E2EC" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="46" y="286" font-size="15" text-anchor="start" fill="#1F2933" font-weight="600">第 2 层：经由「她」当跳板</text>
+  <rect x="300" y="300" width="300" height="48" rx="10" fill="#EAF5EC" stroke="#7FB089"/>
+  <text x="450.0" y="329.0" font-size="14" text-anchor="middle" fill="#1F2933">「她」的表示（已经混过小红）</text>
+  <line x1="450" y1="348" x2="450" y2="386" stroke="#7B8794" stroke-width="1.6" marker-end="url(#ar)"/>
+  <rect x="330" y="388" width="240" height="48" rx="10" fill="#E8F1FB" stroke="#7FA8D0"/>
+  <text x="450.0" y="417.0" font-size="14" text-anchor="middle" fill="#1F2933">「苹果」再一次混合</text>
+  <line x1="570" y1="412" x2="620" y2="412" stroke="#7B8794" stroke-width="1.6" marker-end="url(#ar)"/>
+  <rect x="620" y="388" width="210" height="48" rx="10" fill="#FDF3E7" stroke="#D9A15B"/>
+  <text x="725.0" y="417.4" font-size="15" text-anchor="middle" fill="#1F2933">知道 她 = 小红</text>
+  <text x="46" y="476" font-size="12.5" text-anchor="start" fill="#52606D" font-weight="normal">层数 = 跳数：一层一次混合。要把两条信息接起来，就必须多跑一层。</text>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7B8794"/>
+    </marker>
+  </defs>
+</svg>
